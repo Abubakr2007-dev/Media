@@ -1,0 +1,315 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+.head{
+    display: flex;
+    align-items: center;
+    width: 83%;
+    margin: auto;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+
+.headright {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.headright p {
+font-size: 25px;
+color: #212121;
+}
+
+
+.headright button {
+    background-color: #608AF5;
+    font-size: 25px;
+    border: none;
+    color: white;
+   padding: 14px 10px 14px 10px ;
+    border-radius: 10px;
+}
+
+.iconmenu {
+    width: 30px;
+}
+
+.divicon {
+    display: none;
+}
+
+.sec1 {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.sec1left{
+    margin-top: 80px;
+}
+
+
+.phi {
+    font-size: 35px;
+    color: #002265;
+}
+
+.sec1left h1 {
+    font-size: 35px;
+    color: #002265;
+    width: 50%;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.p1{
+    width: 70%;
+    font-size: 23px;
+    color: #082032;
+    font-family: 400;
+}
+
+.sec2
+ {
+    width: 80%;
+    margin: auto;
+    margin-bottom: 50px;
+ }
+ .cards {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+ }
+ .p2 {
+    font-size: 35px;
+    color:#14279B;
+    text-align: center;
+    margin-top: 100px;
+    font-weight: 400;
+ }
+ .p2 span {
+    font-weight: 800px;
+    color: #050e4b;
+    font-weight: 600;
+ }
+
+ .card1 {
+    width: 350px;
+    height: 280px;
+  
+  text-align: center;
+  border-radius: 13px;
+  box-shadow: 0px 0px 5px ;
+ }
+ .card1 h3 {
+    font-size: 25px;
+font-weight: 400;
+margin-top: 15px;
+ }
+ .card1 span {
+    font-weight: 600;
+ }
+.card1 p{
+    font-size: 18px;
+    font-weight: 400;
+    margin-top: 10px;
+}
+.card1 img {
+    margin-top: 20px;
+}
+
+
+
+ .cards2 {
+    width: 80%;
+    display: flex;
+  justify-content: space-between;
+  margin: auto;
+    margin-top: 50px;
+    margin-bottom: 100px;
+ }
+
+ .card2 {
+    width: 350px;
+   
+  
+  text-align:end ;
+  border-radius: 13px;
+  box-shadow: 0px 0px 5px ;
+ }
+
+ .card2one {
+    display: flex;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+ }
+
+ 
+.im1 {
+    display: flex;
+    margin-left: 15px;
+}
+.card2one p{
+    font-size: 25px;
+color: #6C63FF;
+margin-left: 20px;
+font-weight: 600;
+}
+.p3 {
+    margin-right: 170px;
+     margin-top: -15px;
+     font-size: 13px;
+     color: #4581F6;
+     font-weight: 600;
+}
+
+.p4 {
+    margin-right: 185px;
+    margin-top: -20px;
+    font-weight: 200;
+}
+.im2 {
+    margin-bottom: -5px;
+}
+.im3 {
+   margin-top: 20px ;
+}
+.im4 {
+   margin-top: 15px;
+}
+
+.card3
+{
+width: 168px;
+height: 166px;
+
+text-align: center;
+}
+.card3 p {
+    margin-top: 10px;
+    font-size: 30px;
+    color: #3F3D56;
+}
+.cards3 {
+    display: flex;
+    width: 80%;
+
+ margin: auto;
+ justify-content: space-between;
+}
+
+
+.footer {
+    width: 100%;
+height: 330px;
+  background: url("Vector\ \(17\).png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.p5 {
+    text-align: center;
+    position: relative;
+    top: 280px;
+    font-size: 25px;
+    color: white;
+    font-weight: 400;
+}
+
+
+@media (max-width:510px) {
+    
+
+    .headright{
+        display: none;
+    }
+   
+    .divicon {
+        display: block;
+    }
+
+   .sec1 {
+    flex-direction: column-reverse;
+    width: 90%;
+    
+   }
+
+   .sec1 img {
+    width: 100%;
+   }
+   .sec1left h1 {
+    width: 100%;
+   }
+
+   .sec1 p{
+    width: 100%;
+   }
+
+   .sec2 {
+    width: 100%;
+  
+   }
+   .cards {
+    flex-direction: column;
+   align-items: center;
+   }
+   .card1 {
+    width: 90%;
+    margin-top: 50px;
+   }
+   .p2 {
+    margin-bottom: -50px;
+   }
+
+   .cards2 {
+    flex-direction: column;
+    gap: 50px;
+    width: 90%;
+   }
+   .card2 {
+    width: 100%;
+   }
+   .im2 {
+    width: 90%;
+   }
+
+   .im3 {
+    width: 90%;
+   }
+
+   .im4 {
+    width: 90%;
+   }
+   .p2 {
+    font-size:25px ;
+   padding-top: 50px;
+   margin-bottom: 30px;
+   }
+
+
+
+   .cards3 {
+    flex-direction: column;
+    width: 100%;
+    gap: 50px;
+   }
+   .card3 {
+    width: 100%;
+   }
+
+
+   .footer {
+    width: 100%;
+ height: 330px;
+  background: url("Vector\ \(17\).png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+}
+
+
+
